@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Influenciadores</title>
+<style>
+  :root { --primary:#0b5ed7; --primary-dark:#1a3b6e; --border:#d0d7de; --bg:#f7f8fa; --row:#f3f6fb; --hover:#fff3cd; }
+  * { box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: var(--bg); color:#222; }
+  header { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color:#fff; padding: 20px 28px; }
+  header h1 { margin:0; font-size:22px; }
+  header .sub { opacity:.9; font-size:13px; margin-top:4px; }
+  .container { padding: 20px 28px 60px; }
+  .tabs { display:flex; gap:4px; border-bottom:2px solid var(--primary); margin-bottom:16px; flex-wrap:wrap; }
+  .tab-btn { background:#e9eef7; border:none; padding:10px 18px; cursor:pointer; font-size:14px; font-weight:600; color:#1a3b6e; border-radius:8px 8px 0 0; transition:.15s; }
+  .tab-btn:hover { background:#d6e0f3; }
+  .tab-btn.active { background: var(--primary); color:#fff; }
+  .tab-btn .badge { display:inline-block; margin-left:6px; background: rgba(255,255,255,.25); padding: 2px 8px; border-radius: 999px; font-size:12px; }
+  .tab-btn:not(.active) .badge { background: rgba(11,94,215,.12); color: var(--primary); }
+  .tab-panel { display:none; }
+  .tab-panel.active { display:block; }
+  table { border-collapse: collapse; width:100%; background:#fff; box-shadow:0 1px 3px rgba(0,0,0,0.08); margin-bottom:24px; font-size:13px; }
+  th, td { border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top; }
+  thead th { background: var(--primary); color:#fff; position:sticky; top:0; cursor:pointer; }
+  thead th:hover { background:#0a52bf; }
+  tbody tr:nth-child(even) { background: var(--row); }
+  tbody tr:hover { background: var(--hover); }
+  td a { color: var(--primary); text-decoration:none; word-break: break-all; }
+  td a:hover { text-decoration: underline; }
+  .toolbar { display:flex; gap:10px; align-items:center; margin-bottom:10px; flex-wrap: wrap; }
+  .toolbar input { padding:8px 12px; border:1px solid var(--border); border-radius:6px; min-width:280px; font-size:13px; }
+  .toolbar .info { color:#666; font-size:13px; }
+  .tag { display:inline-block; background: rgba(11,94,215,.1); color: var(--primary); padding: 2px 8px; border-radius: 4px; font-size:12px; font-weight:600; margin: 2px 4px 2px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Influenciadores &mdash; Influenciadores das Collabs (171 encontrados)</h1>
+  <div class="sub">Aba "Influenciadores" do arquivo bluwe.br.xlsx</div>
+</header>
+<div class="container">
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="total">Total Geral <span class="badge">171</span></button>
+<button class="tab-btn" data-tab="marca1">voliacosmeticos <span class="badge">52</span></button>
+<button class="tab-btn" data-tab="marca2">bluwe.br <span class="badge">38</span></button>
+<button class="tab-btn" data-tab="marca3">anylovy.cosmeticos <span class="badge">35</span></button>
+<button class="tab-btn" data-tab="marca4">uzenails <span class="badge">26</span></button>
+<button class="tab-btn" data-tab="marca5">hummaportodas <span class="badge">22</span></button>
+
+  </div>
+  <section id="tab-total" class="tab-panel active"><div class="toolbar"><input type="text" placeholder="Filtrar influenciadores..." data-filter="tab-total"><span class="info">Mostrando <b data-count="tab-total">171</b> de 171 influenciadores</span></div><table>
+<thead><tr><th>#</th><th>Influenciador</th><th>Link do Perfil</th><th>Marca(s) Contratante(s)</th></tr></thead><tbody>
+<tr><td>1</td><td>@loideboaventuranails</td><td><a href="https://www.instagram.com/loideboaventuranails/" target="_blank" rel="noopener">https://www.instagram.com/loideboaventuranails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>2</td><td>@laramachadopro</td><td><a href="https://www.instagram.com/laramachadopro/" target="_blank" rel="noopener">https://www.instagram.com/laramachadopro/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>3</td><td>@kamilavieiranails</td><td><a href="https://www.instagram.com/kamilavieiranails/" target="_blank" rel="noopener">https://www.instagram.com/kamilavieiranails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>4</td><td>@lauranailsacademy</td><td><a href="https://www.instagram.com/lauranailsacademy/" target="_blank" rel="noopener">https://www.instagram.com/lauranailsacademy/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>5</td><td>@maykemullernails</td><td><a href="https://www.instagram.com/maykemullernails/" target="_blank" rel="noopener">https://www.instagram.com/maykemullernails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>6</td><td>@naiaramenossinails</td><td><a href="https://www.instagram.com/naiaramenossinails/" target="_blank" rel="noopener">https://www.instagram.com/naiaramenossinails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>7</td><td>@carolinemnails</td><td><a href="https://www.instagram.com/carolinemnails/" target="_blank" rel="noopener">https://www.instagram.com/carolinemnails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>8</td><td>@fernandaakemi__</td><td><a href="https://www.instagram.com/fernandaakemi__/" target="_blank" rel="noopener">https://www.instagram.com/fernandaakemi__/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>9</td><td>@ingridpena.nailspa</td><td><a href="https://www.instagram.com/ingridpena.nailspa/" target="_blank" rel="noopener">https://www.instagram.com/ingridpena.nailspa/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>10</td><td>@byhelonails</td><td><a href="https://www.instagram.com/byhelonails/" target="_blank" rel="noopener">https://www.instagram.com/byhelonails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>11</td><td>@lorenasouza.nailss</td><td><a href="https://www.instagram.com/lorenasouza.nailss/" target="_blank" rel="noopener">https://www.instagram.com/lorenasouza.nailss/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>12</td><td>@julianapaivanaildesigner</td><td><a href="https://www.instagram.com/julianapaivanaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/julianapaivanaildesigner/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>13</td><td>@francinecalinski_</td><td><a href="https://www.instagram.com/francinecalinski_/" target="_blank" rel="noopener">https://www.instagram.com/francinecalinski_/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>14</td><td>@nailssbyduda</td><td><a href="https://www.instagram.com/nailssbyduda/" target="_blank" rel="noopener">https://www.instagram.com/nailssbyduda/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>15</td><td>@lararamos.nails</td><td><a href="https://www.instagram.com/lararamos.nails/" target="_blank" rel="noopener">https://www.instagram.com/lararamos.nails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>16</td><td>@bluwe.ladob</td><td><a href="https://www.instagram.com/bluwe.ladob/" target="_blank" rel="noopener">https://www.instagram.com/bluwe.ladob/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>17</td><td>@laraaguiarnails</td><td><a href="https://www.instagram.com/laraaguiarnails/" target="_blank" rel="noopener">https://www.instagram.com/laraaguiarnails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>18</td><td>@annalaura.naildesigner</td><td><a href="https://www.instagram.com/annalaura.naildesigner/" target="_blank" rel="noopener">https://www.instagram.com/annalaura.naildesigner/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>19</td><td>@vitoriasalvatore.br</td><td><a href="https://www.instagram.com/vitoriasalvatore.br/" target="_blank" rel="noopener">https://www.instagram.com/vitoriasalvatore.br/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>20</td><td>@unhasdagah</td><td><a href="https://www.instagram.com/unhasdagah/" target="_blank" rel="noopener">https://www.instagram.com/unhasdagah/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>21</td><td>@kelitaunhas</td><td><a href="https://www.instagram.com/kelitaunhas/" target="_blank" rel="noopener">https://www.instagram.com/kelitaunhas/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>22</td><td>@mireiateixeira.nails</td><td><a href="https://www.instagram.com/mireiateixeira.nails/" target="_blank" rel="noopener">https://www.instagram.com/mireiateixeira.nails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>23</td><td>@gabriellacarvalho_nails</td><td><a href="https://www.instagram.com/gabriellacarvalho_nails/" target="_blank" rel="noopener">https://www.instagram.com/gabriellacarvalho_nails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>24</td><td>@schwambachedna</td><td><a href="https://www.instagram.com/schwambachedna/" target="_blank" rel="noopener">https://www.instagram.com/schwambachedna/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>25</td><td>@kelenfrese_nails</td><td><a href="https://www.instagram.com/kelenfrese_nails/" target="_blank" rel="noopener">https://www.instagram.com/kelenfrese_nails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>26</td><td>@eugloriafalcao</td><td><a href="https://www.instagram.com/eugloriafalcao/" target="_blank" rel="noopener">https://www.instagram.com/eugloriafalcao/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>27</td><td>@dhessivane_lima</td><td><a href="https://www.instagram.com/dhessivane_lima/" target="_blank" rel="noopener">https://www.instagram.com/dhessivane_lima/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>28</td><td>@studiobrush_nails</td><td><a href="https://www.instagram.com/studiobrush_nails/" target="_blank" rel="noopener">https://www.instagram.com/studiobrush_nails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>29</td><td>@gabireginanaildesigner</td><td><a href="https://www.instagram.com/gabireginanaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/gabireginanaildesigner/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>30</td><td>@alicemallmannn</td><td><a href="https://www.instagram.com/alicemallmannn/" target="_blank" rel="noopener">https://www.instagram.com/alicemallmannn/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>31</td><td>@palomavieira.nails</td><td><a href="https://www.instagram.com/palomavieira.nails/" target="_blank" rel="noopener">https://www.instagram.com/palomavieira.nails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>32</td><td>@janesilvanails</td><td><a href="https://www.instagram.com/janesilvanails/" target="_blank" rel="noopener">https://www.instagram.com/janesilvanails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>33</td><td>@tainacardosodesignerdeunhas</td><td><a href="https://www.instagram.com/tainacardosodesignerdeunhas/" target="_blank" rel="noopener">https://www.instagram.com/tainacardosodesignerdeunhas/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>34</td><td>@rafaelamarzanonails</td><td><a href="https://www.instagram.com/rafaelamarzanonails/" target="_blank" rel="noopener">https://www.instagram.com/rafaelamarzanonails/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>35</td><td>@festhairbrasil</td><td><a href="https://www.instagram.com/festhairbrasil/" target="_blank" rel="noopener">https://www.instagram.com/festhairbrasil/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>36</td><td>@allungaredistribuidoranail</td><td><a href="https://www.instagram.com/allungaredistribuidoranail/" target="_blank" rel="noopener">https://www.instagram.com/allungaredistribuidoranail/</a></td><td><span class="tag">anylovy.cosmeticos</span> <span class="tag">bluwe.br</span> <span class="tag">uzenails</span> </td></tr>
+<tr><td>37</td><td>@erika.mazziero</td><td><a href="https://www.instagram.com/erika.mazziero/" target="_blank" rel="noopener">https://www.instagram.com/erika.mazziero/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>38</td><td>@maosde_fadastudio</td><td><a href="https://www.instagram.com/maosde_fadastudio/" target="_blank" rel="noopener">https://www.instagram.com/maosde_fadastudio/</a></td><td><span class="tag">bluwe.br</span> </td></tr>
+<tr><td>39</td><td>@isabellaaltoe_nails</td><td><a href="https://www.instagram.com/isabellaaltoe_nails/" target="_blank" rel="noopener">https://www.instagram.com/isabellaaltoe_nails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>40</td><td>@camilaoliveiranaill</td><td><a href="https://www.instagram.com/camilaoliveiranaill/" target="_blank" rel="noopener">https://www.instagram.com/camilaoliveiranaill/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>41</td><td>@milenaeduardanails.pro</td><td><a href="https://www.instagram.com/milenaeduardanails.pro/" target="_blank" rel="noopener">https://www.instagram.com/milenaeduardanails.pro/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>42</td><td>@renato.irineu_nails</td><td><a href="https://www.instagram.com/renato.irineu_nails/" target="_blank" rel="noopener">https://www.instagram.com/renato.irineu_nails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>43</td><td>@alinemesquitanailmaster</td><td><a href="https://www.instagram.com/alinemesquitanailmaster/" target="_blank" rel="noopener">https://www.instagram.com/alinemesquitanailmaster/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>44</td><td>@aryannemoreira_nailmaster</td><td><a href="https://www.instagram.com/aryannemoreira_nailmaster/" target="_blank" rel="noopener">https://www.instagram.com/aryannemoreira_nailmaster/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>45</td><td>@evellync_nails</td><td><a href="https://www.instagram.com/evellync_nails/" target="_blank" rel="noopener">https://www.instagram.com/evellync_nails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>46</td><td>@espacokarolmachado</td><td><a href="https://www.instagram.com/espacokarolmachado/" target="_blank" rel="noopener">https://www.instagram.com/espacokarolmachado/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>47</td><td>@studio_yasmiin_azevedo</td><td><a href="https://www.instagram.com/studio_yasmiin_azevedo/" target="_blank" rel="noopener">https://www.instagram.com/studio_yasmiin_azevedo/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>48</td><td>@nailskamilasilva</td><td><a href="https://www.instagram.com/nailskamilasilva/" target="_blank" rel="noopener">https://www.instagram.com/nailskamilasilva/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>49</td><td>@dannyalmeidanails</td><td><a href="https://www.instagram.com/dannyalmeidanails/" target="_blank" rel="noopener">https://www.instagram.com/dannyalmeidanails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>50</td><td>@palomafantinnails</td><td><a href="https://www.instagram.com/palomafantinnails/" target="_blank" rel="noopener">https://www.instagram.com/palomafantinnails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>51</td><td>@espaco_crismoraisnails</td><td><a href="https://www.instagram.com/espaco_crismoraisnails/" target="_blank" rel="noopener">https://www.instagram.com/espaco_crismoraisnails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>52</td><td>@studio_dantas_</td><td><a href="https://www.instagram.com/studio_dantas_/" target="_blank" rel="noopener">https://www.instagram.com/studio_dantas_/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>53</td><td>@priscillinhamattos</td><td><a href="https://www.instagram.com/priscillinhamattos/" target="_blank" rel="noopener">https://www.instagram.com/priscillinhamattos/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>54</td><td>@sabrina_naills_</td><td><a href="https://www.instagram.com/sabrina_naills_/" target="_blank" rel="noopener">https://www.instagram.com/sabrina_naills_/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>55</td><td>@aleairesnaildesigner</td><td><a href="https://www.instagram.com/aleairesnaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/aleairesnaildesigner/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>56</td><td>@gerusadesignernf</td><td><a href="https://www.instagram.com/gerusadesignernf/" target="_blank" rel="noopener">https://www.instagram.com/gerusadesignernf/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>57</td><td>@jenirodriguesnails_</td><td><a href="https://www.instagram.com/jenirodriguesnails_/" target="_blank" rel="noopener">https://www.instagram.com/jenirodriguesnails_/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>58</td><td>@tdproduzida</td><td><a href="https://www.instagram.com/tdproduzida/" target="_blank" rel="noopener">https://www.instagram.com/tdproduzida/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>59</td><td>@chaysouza_nails</td><td><a href="https://www.instagram.com/chaysouza_nails/" target="_blank" rel="noopener">https://www.instagram.com/chaysouza_nails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>60</td><td>@jenefernails</td><td><a href="https://www.instagram.com/jenefernails/" target="_blank" rel="noopener">https://www.instagram.com/jenefernails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>61</td><td>@ingridfnails</td><td><a href="https://www.instagram.com/ingridfnails/" target="_blank" rel="noopener">https://www.instagram.com/ingridfnails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>62</td><td>@mayaralaranjanails</td><td><a href="https://www.instagram.com/mayaralaranjanails/" target="_blank" rel="noopener">https://www.instagram.com/mayaralaranjanails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>63</td><td>@gabrielapereira_nails</td><td><a href="https://www.instagram.com/gabrielapereira_nails/" target="_blank" rel="noopener">https://www.instagram.com/gabrielapereira_nails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>64</td><td>@bhnailsacademy</td><td><a href="https://www.instagram.com/bhnailsacademy/" target="_blank" rel="noopener">https://www.instagram.com/bhnailsacademy/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>65</td><td>@isabelyalvesnails</td><td><a href="https://www.instagram.com/isabelyalvesnails/" target="_blank" rel="noopener">https://www.instagram.com/isabelyalvesnails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>66</td><td>@rabelonails_</td><td><a href="https://www.instagram.com/rabelonails_/" target="_blank" rel="noopener">https://www.instagram.com/rabelonails_/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>67</td><td>@anamedeiros_nail</td><td><a href="https://www.instagram.com/anamedeiros_nail/" target="_blank" rel="noopener">https://www.instagram.com/anamedeiros_nail/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>68</td><td>@clayna_naildesigner</td><td><a href="https://www.instagram.com/clayna_naildesigner/" target="_blank" rel="noopener">https://www.instagram.com/clayna_naildesigner/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>69</td><td>@carvalhos_nails</td><td><a href="https://www.instagram.com/carvalhos_nails/" target="_blank" rel="noopener">https://www.instagram.com/carvalhos_nails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>70</td><td>@darlenelaube_unhas</td><td><a href="https://www.instagram.com/darlenelaube_unhas/" target="_blank" rel="noopener">https://www.instagram.com/darlenelaube_unhas/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>71</td><td>@studiobrunacarriel</td><td><a href="https://www.instagram.com/studiobrunacarriel/" target="_blank" rel="noopener">https://www.instagram.com/studiobrunacarriel/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>72</td><td>@anna_clara.naildesigner</td><td><a href="https://www.instagram.com/anna_clara.naildesigner/" target="_blank" rel="noopener">https://www.instagram.com/anna_clara.naildesigner/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>73</td><td>@natalianailsdesigner</td><td><a href="https://www.instagram.com/natalianailsdesigner/" target="_blank" rel="noopener">https://www.instagram.com/natalianailsdesigner/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>74</td><td>@bibialvesnagel</td><td><a href="https://www.instagram.com/bibialvesnagel/" target="_blank" rel="noopener">https://www.instagram.com/bibialvesnagel/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>75</td><td>@iandnails</td><td><a href="https://www.instagram.com/iandnails/" target="_blank" rel="noopener">https://www.instagram.com/iandnails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>76</td><td>@jhenefernaildesigner</td><td><a href="https://www.instagram.com/jhenefernaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/jhenefernaildesigner/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>77</td><td>@doryel.nails</td><td><a href="https://www.instagram.com/doryel.nails/" target="_blank" rel="noopener">https://www.instagram.com/doryel.nails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>78</td><td>@biabrognanails</td><td><a href="https://www.instagram.com/biabrognanails/" target="_blank" rel="noopener">https://www.instagram.com/biabrognanails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>79</td><td>@luisfvolia</td><td><a href="https://www.instagram.com/luisfvolia/" target="_blank" rel="noopener">https://www.instagram.com/luisfvolia/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>80</td><td>@kelvya.sa</td><td><a href="https://www.instagram.com/kelvya.sa/" target="_blank" rel="noopener">https://www.instagram.com/kelvya.sa/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>81</td><td>@daymotanailsoficial</td><td><a href="https://www.instagram.com/daymotanailsoficial/" target="_blank" rel="noopener">https://www.instagram.com/daymotanailsoficial/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>82</td><td>@talineleonelnails.pro</td><td><a href="https://www.instagram.com/talineleonelnails.pro/" target="_blank" rel="noopener">https://www.instagram.com/talineleonelnails.pro/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>83</td><td>@studios_eslane_silva_</td><td><a href="https://www.instagram.com/studios_eslane_silva_/" target="_blank" rel="noopener">https://www.instagram.com/studios_eslane_silva_/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>84</td><td>@studio__bf</td><td><a href="https://www.instagram.com/studio__bf/" target="_blank" rel="noopener">https://www.instagram.com/studio__bf/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>85</td><td>@amandaalvesunhas</td><td><a href="https://www.instagram.com/amandaalvesunhas/" target="_blank" rel="noopener">https://www.instagram.com/amandaalvesunhas/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>86</td><td>@samarasilva_master</td><td><a href="https://www.instagram.com/samarasilva_master/" target="_blank" rel="noopener">https://www.instagram.com/samarasilva_master/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>87</td><td>@maisasantiagonails</td><td><a href="https://www.instagram.com/maisasantiagonails/" target="_blank" rel="noopener">https://www.instagram.com/maisasantiagonails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>88</td><td>@michelly_nailsoficial</td><td><a href="https://www.instagram.com/michelly_nailsoficial/" target="_blank" rel="noopener">https://www.instagram.com/michelly_nailsoficial/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>89</td><td>@brendamelo_nailmaster</td><td><a href="https://www.instagram.com/brendamelo_nailmaster/" target="_blank" rel="noopener">https://www.instagram.com/brendamelo_nailmaster/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>90</td><td>@lucypnails</td><td><a href="https://www.instagram.com/lucypnails/" target="_blank" rel="noopener">https://www.instagram.com/lucypnails/</a></td><td><span class="tag">voliacosmeticos</span> </td></tr>
+<tr><td>91</td><td>@mayracostanails_</td><td><a href="https://www.instagram.com/mayracostanails_/" target="_blank" rel="noopener">https://www.instagram.com/mayracostanails_/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>92</td><td>@laizatatiane_nails</td><td><a href="https://www.instagram.com/laizatatiane_nails/" target="_blank" rel="noopener">https://www.instagram.com/laizatatiane_nails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>93</td><td>@sublimeunhas</td><td><a href="https://www.instagram.com/sublimeunhas/" target="_blank" rel="noopener">https://www.instagram.com/sublimeunhas/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>94</td><td>@livianarahdesigner</td><td><a href="https://www.instagram.com/livianarahdesigner/" target="_blank" rel="noopener">https://www.instagram.com/livianarahdesigner/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>95</td><td>@giselledamattanails</td><td><a href="https://www.instagram.com/giselledamattanails/" target="_blank" rel="noopener">https://www.instagram.com/giselledamattanails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>96</td><td>@jullyarodriguesnails</td><td><a href="https://www.instagram.com/jullyarodriguesnails/" target="_blank" rel="noopener">https://www.instagram.com/jullyarodriguesnails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>97</td><td>@myla_oliveira.nails</td><td><a href="https://www.instagram.com/myla_oliveira.nails/" target="_blank" rel="noopener">https://www.instagram.com/myla_oliveira.nails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>98</td><td>@lary_kristhynne</td><td><a href="https://www.instagram.com/lary_kristhynne/" target="_blank" rel="noopener">https://www.instagram.com/lary_kristhynne/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>99</td><td>@gabrielafacure</td><td><a href="https://www.instagram.com/gabrielafacure/" target="_blank" rel="noopener">https://www.instagram.com/gabrielafacure/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>100</td><td>@gabiiunhas_</td><td><a href="https://www.instagram.com/gabiiunhas_/" target="_blank" rel="noopener">https://www.instagram.com/gabiiunhas_/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>101</td><td>@wellenpereiranail</td><td><a href="https://www.instagram.com/wellenpereiranail/" target="_blank" rel="noopener">https://www.instagram.com/wellenpereiranail/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>102</td><td>@katimaraloponails</td><td><a href="https://www.instagram.com/katimaraloponails/" target="_blank" rel="noopener">https://www.instagram.com/katimaraloponails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>103</td><td>@karla_fernandesnaildesigner</td><td><a href="https://www.instagram.com/karla_fernandesnaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/karla_fernandesnaildesigner/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>104</td><td>@laryssabrito_nails</td><td><a href="https://www.instagram.com/laryssabrito_nails/" target="_blank" rel="noopener">https://www.instagram.com/laryssabrito_nails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>105</td><td>@netilinmnails</td><td><a href="https://www.instagram.com/netilinmnails/" target="_blank" rel="noopener">https://www.instagram.com/netilinmnails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>106</td><td>@lorranylimanails</td><td><a href="https://www.instagram.com/lorranylimanails/" target="_blank" rel="noopener">https://www.instagram.com/lorranylimanails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>107</td><td>@jessicafranca.unhas</td><td><a href="https://www.instagram.com/jessicafranca.unhas/" target="_blank" rel="noopener">https://www.instagram.com/jessicafranca.unhas/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>108</td><td>@iasminsantos_nails_</td><td><a href="https://www.instagram.com/iasminsantos_nails_/" target="_blank" rel="noopener">https://www.instagram.com/iasminsantos_nails_/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>109</td><td>@rafaellanails_design</td><td><a href="https://www.instagram.com/rafaellanails_design/" target="_blank" rel="noopener">https://www.instagram.com/rafaellanails_design/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>110</td><td>@thayna_santos_nails</td><td><a href="https://www.instagram.com/thayna_santos_nails/" target="_blank" rel="noopener">https://www.instagram.com/thayna_santos_nails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>111</td><td>@manuuu.ferrer</td><td><a href="https://www.instagram.com/manuuu.ferrer/" target="_blank" rel="noopener">https://www.instagram.com/manuuu.ferrer/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>112</td><td>@ju_favorita</td><td><a href="https://www.instagram.com/ju_favorita/" target="_blank" rel="noopener">https://www.instagram.com/ju_favorita/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>113</td><td>@hairnor.pe</td><td><a href="https://www.instagram.com/hairnor.pe/" target="_blank" rel="noopener">https://www.instagram.com/hairnor.pe/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>114</td><td>@jennifercarvalhostudio</td><td><a href="https://www.instagram.com/jennifercarvalhostudio/" target="_blank" rel="noopener">https://www.instagram.com/jennifercarvalhostudio/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>115</td><td>@nailcaoliveira_</td><td><a href="https://www.instagram.com/nailcaoliveira_/" target="_blank" rel="noopener">https://www.instagram.com/nailcaoliveira_/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>116</td><td>@nannyaraujo.nails</td><td><a href="https://www.instagram.com/nannyaraujo.nails/" target="_blank" rel="noopener">https://www.instagram.com/nannyaraujo.nails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>117</td><td>@alineloureironails</td><td><a href="https://www.instagram.com/alineloureironails/" target="_blank" rel="noopener">https://www.instagram.com/alineloureironails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>118</td><td>@nirlainemoraes</td><td><a href="https://www.instagram.com/nirlainemoraes/" target="_blank" rel="noopener">https://www.instagram.com/nirlainemoraes/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>119</td><td>@rayssaelizana_nailsacademy</td><td><a href="https://www.instagram.com/rayssaelizana_nailsacademy/" target="_blank" rel="noopener">https://www.instagram.com/rayssaelizana_nailsacademy/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>120</td><td>@jessycafernandesnails</td><td><a href="https://www.instagram.com/jessycafernandesnails/" target="_blank" rel="noopener">https://www.instagram.com/jessycafernandesnails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>121</td><td>@tatianamagalhaesnails</td><td><a href="https://www.instagram.com/tatianamagalhaesnails/" target="_blank" rel="noopener">https://www.instagram.com/tatianamagalhaesnails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>122</td><td>@cledivanialobo_nails</td><td><a href="https://www.instagram.com/cledivanialobo_nails/" target="_blank" rel="noopener">https://www.instagram.com/cledivanialobo_nails/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>123</td><td>@ranny.nailss</td><td><a href="https://www.instagram.com/ranny.nailss/" target="_blank" rel="noopener">https://www.instagram.com/ranny.nailss/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>124</td><td>@vivyunhas_</td><td><a href="https://www.instagram.com/vivyunhas_/" target="_blank" rel="noopener">https://www.instagram.com/vivyunhas_/</a></td><td><span class="tag">anylovy.cosmeticos</span> </td></tr>
+<tr><td>125</td><td>@katibrito</td><td><a href="https://www.instagram.com/katibrito/" target="_blank" rel="noopener">https://www.instagram.com/katibrito/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>126</td><td>@jaysonsilvaoficial</td><td><a href="https://www.instagram.com/jaysonsilvaoficial/" target="_blank" rel="noopener">https://www.instagram.com/jaysonsilvaoficial/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>127</td><td>@veronicamottanails</td><td><a href="https://www.instagram.com/veronicamottanails/" target="_blank" rel="noopener">https://www.instagram.com/veronicamottanails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>128</td><td>@cibelecosta_nails</td><td><a href="https://www.instagram.com/cibelecosta_nails/" target="_blank" rel="noopener">https://www.instagram.com/cibelecosta_nails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>129</td><td>@railoncastro_unhas</td><td><a href="https://www.instagram.com/railoncastro_unhas/" target="_blank" rel="noopener">https://www.instagram.com/railoncastro_unhas/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>130</td><td>@palomapolli_nails</td><td><a href="https://www.instagram.com/palomapolli_nails/" target="_blank" rel="noopener">https://www.instagram.com/palomapolli_nails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>131</td><td>@esthergomes_unhas</td><td><a href="https://www.instagram.com/esthergomes_unhas/" target="_blank" rel="noopener">https://www.instagram.com/esthergomes_unhas/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>132</td><td>@nanynailscuiaba</td><td><a href="https://www.instagram.com/nanynailscuiaba/" target="_blank" rel="noopener">https://www.instagram.com/nanynailscuiaba/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>133</td><td>@divas_nailsart</td><td><a href="https://www.instagram.com/divas_nailsart/" target="_blank" rel="noopener">https://www.instagram.com/divas_nailsart/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>134</td><td>@joyceyasminnails</td><td><a href="https://www.instagram.com/joyceyasminnails/" target="_blank" rel="noopener">https://www.instagram.com/joyceyasminnails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>135</td><td>@raillastefany.nail</td><td><a href="https://www.instagram.com/raillastefany.nail/" target="_blank" rel="noopener">https://www.instagram.com/raillastefany.nail/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>136</td><td>@cleo.maria.nails</td><td><a href="https://www.instagram.com/cleo.maria.nails/" target="_blank" rel="noopener">https://www.instagram.com/cleo.maria.nails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>137</td><td>@studiobygiullia</td><td><a href="https://www.instagram.com/studiobygiullia/" target="_blank" rel="noopener">https://www.instagram.com/studiobygiullia/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>138</td><td>@emilynailpro</td><td><a href="https://www.instagram.com/emilynailpro/" target="_blank" rel="noopener">https://www.instagram.com/emilynailpro/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>139</td><td>@akarolynamaster</td><td><a href="https://www.instagram.com/akarolynamaster/" target="_blank" rel="noopener">https://www.instagram.com/akarolynamaster/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>140</td><td>@francielycarvalhonails</td><td><a href="https://www.instagram.com/francielycarvalhonails/" target="_blank" rel="noopener">https://www.instagram.com/francielycarvalhonails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>141</td><td>@biagomesnail</td><td><a href="https://www.instagram.com/biagomesnail/" target="_blank" rel="noopener">https://www.instagram.com/biagomesnail/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>142</td><td>@paulasouzaanails</td><td><a href="https://www.instagram.com/paulasouzaanails/" target="_blank" rel="noopener">https://www.instagram.com/paulasouzaanails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>143</td><td>@jhenifercristinass</td><td><a href="https://www.instagram.com/jhenifercristinass/" target="_blank" rel="noopener">https://www.instagram.com/jhenifercristinass/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>144</td><td>@carlaleitenaildesigner</td><td><a href="https://www.instagram.com/carlaleitenaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/carlaleitenaildesigner/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>145</td><td>@unhasdovinicius</td><td><a href="https://www.instagram.com/unhasdovinicius/" target="_blank" rel="noopener">https://www.instagram.com/unhasdovinicius/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>146</td><td>@rafa.soleil_nails</td><td><a href="https://www.instagram.com/rafa.soleil_nails/" target="_blank" rel="noopener">https://www.instagram.com/rafa.soleil_nails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>147</td><td>@brunachagasnailmaster</td><td><a href="https://www.instagram.com/brunachagasnailmaster/" target="_blank" rel="noopener">https://www.instagram.com/brunachagasnailmaster/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>148</td><td>@camillireiis_nails</td><td><a href="https://www.instagram.com/camillireiis_nails/" target="_blank" rel="noopener">https://www.instagram.com/camillireiis_nails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>149</td><td>@beatrizamelianails</td><td><a href="https://www.instagram.com/beatrizamelianails/" target="_blank" rel="noopener">https://www.instagram.com/beatrizamelianails/</a></td><td><span class="tag">uzenails</span> </td></tr>
+<tr><td>150</td><td>@nay__nails</td><td><a href="https://www.instagram.com/nay__nails/" target="_blank" rel="noopener">https://www.instagram.com/nay__nails/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>151</td><td>@designerbach</td><td><a href="https://www.instagram.com/designerbach/" target="_blank" rel="noopener">https://www.instagram.com/designerbach/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>152</td><td>@bea.bellas_unhas</td><td><a href="https://www.instagram.com/bea.bellas_unhas/" target="_blank" rel="noopener">https://www.instagram.com/bea.bellas_unhas/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>153</td><td>@emanuel_humma_</td><td><a href="https://www.instagram.com/emanuel_humma_/" target="_blank" rel="noopener">https://www.instagram.com/emanuel_humma_/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>154</td><td>@ritacassia.nailss</td><td><a href="https://www.instagram.com/ritacassia.nailss/" target="_blank" rel="noopener">https://www.instagram.com/ritacassia.nailss/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>155</td><td>@perfumariauehara</td><td><a href="https://www.instagram.com/perfumariauehara/" target="_blank" rel="noopener">https://www.instagram.com/perfumariauehara/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>156</td><td>@unhas.asbelas</td><td><a href="https://www.instagram.com/unhas.asbelas/" target="_blank" rel="noopener">https://www.instagram.com/unhas.asbelas/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>157</td><td>@hummacarol</td><td><a href="https://www.instagram.com/hummacarol/" target="_blank" rel="noopener">https://www.instagram.com/hummacarol/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>158</td><td>@rosianialmeidaunhas</td><td><a href="https://www.instagram.com/rosianialmeidaunhas/" target="_blank" rel="noopener">https://www.instagram.com/rosianialmeidaunhas/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>159</td><td>@raquelquirinonails</td><td><a href="https://www.instagram.com/raquelquirinonails/" target="_blank" rel="noopener">https://www.instagram.com/raquelquirinonails/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>160</td><td>@alidaoliveiranails</td><td><a href="https://www.instagram.com/alidaoliveiranails/" target="_blank" rel="noopener">https://www.instagram.com/alidaoliveiranails/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>161</td><td>@edivania.c_nails</td><td><a href="https://www.instagram.com/edivania.c_nails/" target="_blank" rel="noopener">https://www.instagram.com/edivania.c_nails/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>162</td><td>@cantinhodavih_nails</td><td><a href="https://www.instagram.com/cantinhodavih_nails/" target="_blank" rel="noopener">https://www.instagram.com/cantinhodavih_nails/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>163</td><td>@raiianyrodriigues</td><td><a href="https://www.instagram.com/raiianyrodriigues/" target="_blank" rel="noopener">https://www.instagram.com/raiianyrodriigues/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>164</td><td>@evainecosta.nails</td><td><a href="https://www.instagram.com/evainecosta.nails/" target="_blank" rel="noopener">https://www.instagram.com/evainecosta.nails/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>165</td><td>@wpnathalia</td><td><a href="https://www.instagram.com/wpnathalia/" target="_blank" rel="noopener">https://www.instagram.com/wpnathalia/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>166</td><td>@hummaforlash</td><td><a href="https://www.instagram.com/hummaforlash/" target="_blank" rel="noopener">https://www.instagram.com/hummaforlash/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>167</td><td>@andressagadottinails</td><td><a href="https://www.instagram.com/andressagadottinails/" target="_blank" rel="noopener">https://www.instagram.com/andressagadottinails/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>168</td><td>@erica.oliverinstrutoramaster</td><td><a href="https://www.instagram.com/erica.oliverinstrutoramaster/" target="_blank" rel="noopener">https://www.instagram.com/erica.oliverinstrutoramaster/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>169</td><td>@nailsbynunes</td><td><a href="https://www.instagram.com/nailsbynunes/" target="_blank" rel="noopener">https://www.instagram.com/nailsbynunes/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>170</td><td>@moniquecerqueiraoficial</td><td><a href="https://www.instagram.com/moniquecerqueiraoficial/" target="_blank" rel="noopener">https://www.instagram.com/moniquecerqueiraoficial/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+<tr><td>171</td><td>@claramareto.nail</td><td><a href="https://www.instagram.com/claramareto.nail/" target="_blank" rel="noopener">https://www.instagram.com/claramareto.nail/</a></td><td><span class="tag">hummaportodas</span> </td></tr>
+</tbody></table>
+</section>
+<section id="tab-marca1" class="tab-panel"><div class="toolbar"><input type="text" placeholder="Filtrar influenciadores..." data-filter="tab-marca1"><span class="info">Mostrando <b data-count="tab-marca1">52</b> de 52 influenciadores em voliacosmeticos</span></div><table>
+<thead><tr><th>#</th><th>Influenciador</th><th>Link do Perfil</th></tr></thead><tbody>
+<tr><td>1</td><td>@isabellaaltoe_nails</td><td><a href="https://www.instagram.com/isabellaaltoe_nails/" target="_blank" rel="noopener">https://www.instagram.com/isabellaaltoe_nails/</a></td></tr>
+<tr><td>2</td><td>@camilaoliveiranaill</td><td><a href="https://www.instagram.com/camilaoliveiranaill/" target="_blank" rel="noopener">https://www.instagram.com/camilaoliveiranaill/</a></td></tr>
+<tr><td>3</td><td>@milenaeduardanails.pro</td><td><a href="https://www.instagram.com/milenaeduardanails.pro/" target="_blank" rel="noopener">https://www.instagram.com/milenaeduardanails.pro/</a></td></tr>
+<tr><td>4</td><td>@renato.irineu_nails</td><td><a href="https://www.instagram.com/renato.irineu_nails/" target="_blank" rel="noopener">https://www.instagram.com/renato.irineu_nails/</a></td></tr>
+<tr><td>5</td><td>@alinemesquitanailmaster</td><td><a href="https://www.instagram.com/alinemesquitanailmaster/" target="_blank" rel="noopener">https://www.instagram.com/alinemesquitanailmaster/</a></td></tr>
+<tr><td>6</td><td>@aryannemoreira_nailmaster</td><td><a href="https://www.instagram.com/aryannemoreira_nailmaster/" target="_blank" rel="noopener">https://www.instagram.com/aryannemoreira_nailmaster/</a></td></tr>
+<tr><td>7</td><td>@evellync_nails</td><td><a href="https://www.instagram.com/evellync_nails/" target="_blank" rel="noopener">https://www.instagram.com/evellync_nails/</a></td></tr>
+<tr><td>8</td><td>@espacokarolmachado</td><td><a href="https://www.instagram.com/espacokarolmachado/" target="_blank" rel="noopener">https://www.instagram.com/espacokarolmachado/</a></td></tr>
+<tr><td>9</td><td>@studio_yasmiin_azevedo</td><td><a href="https://www.instagram.com/studio_yasmiin_azevedo/" target="_blank" rel="noopener">https://www.instagram.com/studio_yasmiin_azevedo/</a></td></tr>
+<tr><td>10</td><td>@nailskamilasilva</td><td><a href="https://www.instagram.com/nailskamilasilva/" target="_blank" rel="noopener">https://www.instagram.com/nailskamilasilva/</a></td></tr>
+<tr><td>11</td><td>@dannyalmeidanails</td><td><a href="https://www.instagram.com/dannyalmeidanails/" target="_blank" rel="noopener">https://www.instagram.com/dannyalmeidanails/</a></td></tr>
+<tr><td>12</td><td>@palomafantinnails</td><td><a href="https://www.instagram.com/palomafantinnails/" target="_blank" rel="noopener">https://www.instagram.com/palomafantinnails/</a></td></tr>
+<tr><td>13</td><td>@espaco_crismoraisnails</td><td><a href="https://www.instagram.com/espaco_crismoraisnails/" target="_blank" rel="noopener">https://www.instagram.com/espaco_crismoraisnails/</a></td></tr>
+<tr><td>14</td><td>@studio_dantas_</td><td><a href="https://www.instagram.com/studio_dantas_/" target="_blank" rel="noopener">https://www.instagram.com/studio_dantas_/</a></td></tr>
+<tr><td>15</td><td>@priscillinhamattos</td><td><a href="https://www.instagram.com/priscillinhamattos/" target="_blank" rel="noopener">https://www.instagram.com/priscillinhamattos/</a></td></tr>
+<tr><td>16</td><td>@sabrina_naills_</td><td><a href="https://www.instagram.com/sabrina_naills_/" target="_blank" rel="noopener">https://www.instagram.com/sabrina_naills_/</a></td></tr>
+<tr><td>17</td><td>@aleairesnaildesigner</td><td><a href="https://www.instagram.com/aleairesnaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/aleairesnaildesigner/</a></td></tr>
+<tr><td>18</td><td>@gerusadesignernf</td><td><a href="https://www.instagram.com/gerusadesignernf/" target="_blank" rel="noopener">https://www.instagram.com/gerusadesignernf/</a></td></tr>
+<tr><td>19</td><td>@jenirodriguesnails_</td><td><a href="https://www.instagram.com/jenirodriguesnails_/" target="_blank" rel="noopener">https://www.instagram.com/jenirodriguesnails_/</a></td></tr>
+<tr><td>20</td><td>@tdproduzida</td><td><a href="https://www.instagram.com/tdproduzida/" target="_blank" rel="noopener">https://www.instagram.com/tdproduzida/</a></td></tr>
+<tr><td>21</td><td>@chaysouza_nails</td><td><a href="https://www.instagram.com/chaysouza_nails/" target="_blank" rel="noopener">https://www.instagram.com/chaysouza_nails/</a></td></tr>
+<tr><td>22</td><td>@jenefernails</td><td><a href="https://www.instagram.com/jenefernails/" target="_blank" rel="noopener">https://www.instagram.com/jenefernails/</a></td></tr>
+<tr><td>23</td><td>@ingridfnails</td><td><a href="https://www.instagram.com/ingridfnails/" target="_blank" rel="noopener">https://www.instagram.com/ingridfnails/</a></td></tr>
+<tr><td>24</td><td>@mayaralaranjanails</td><td><a href="https://www.instagram.com/mayaralaranjanails/" target="_blank" rel="noopener">https://www.instagram.com/mayaralaranjanails/</a></td></tr>
+<tr><td>25</td><td>@gabrielapereira_nails</td><td><a href="https://www.instagram.com/gabrielapereira_nails/" target="_blank" rel="noopener">https://www.instagram.com/gabrielapereira_nails/</a></td></tr>
+<tr><td>26</td><td>@bhnailsacademy</td><td><a href="https://www.instagram.com/bhnailsacademy/" target="_blank" rel="noopener">https://www.instagram.com/bhnailsacademy/</a></td></tr>
+<tr><td>27</td><td>@isabelyalvesnails</td><td><a href="https://www.instagram.com/isabelyalvesnails/" target="_blank" rel="noopener">https://www.instagram.com/isabelyalvesnails/</a></td></tr>
+<tr><td>28</td><td>@rabelonails_</td><td><a href="https://www.instagram.com/rabelonails_/" target="_blank" rel="noopener">https://www.instagram.com/rabelonails_/</a></td></tr>
+<tr><td>29</td><td>@anamedeiros_nail</td><td><a href="https://www.instagram.com/anamedeiros_nail/" target="_blank" rel="noopener">https://www.instagram.com/anamedeiros_nail/</a></td></tr>
+<tr><td>30</td><td>@clayna_naildesigner</td><td><a href="https://www.instagram.com/clayna_naildesigner/" target="_blank" rel="noopener">https://www.instagram.com/clayna_naildesigner/</a></td></tr>
+<tr><td>31</td><td>@carvalhos_nails</td><td><a href="https://www.instagram.com/carvalhos_nails/" target="_blank" rel="noopener">https://www.instagram.com/carvalhos_nails/</a></td></tr>
+<tr><td>32</td><td>@darlenelaube_unhas</td><td><a href="https://www.instagram.com/darlenelaube_unhas/" target="_blank" rel="noopener">https://www.instagram.com/darlenelaube_unhas/</a></td></tr>
+<tr><td>33</td><td>@studiobrunacarriel</td><td><a href="https://www.instagram.com/studiobrunacarriel/" target="_blank" rel="noopener">https://www.instagram.com/studiobrunacarriel/</a></td></tr>
+<tr><td>34</td><td>@anna_clara.naildesigner</td><td><a href="https://www.instagram.com/anna_clara.naildesigner/" target="_blank" rel="noopener">https://www.instagram.com/anna_clara.naildesigner/</a></td></tr>
+<tr><td>35</td><td>@natalianailsdesigner</td><td><a href="https://www.instagram.com/natalianailsdesigner/" target="_blank" rel="noopener">https://www.instagram.com/natalianailsdesigner/</a></td></tr>
+<tr><td>36</td><td>@bibialvesnagel</td><td><a href="https://www.instagram.com/bibialvesnagel/" target="_blank" rel="noopener">https://www.instagram.com/bibialvesnagel/</a></td></tr>
+<tr><td>37</td><td>@iandnails</td><td><a href="https://www.instagram.com/iandnails/" target="_blank" rel="noopener">https://www.instagram.com/iandnails/</a></td></tr>
+<tr><td>38</td><td>@jhenefernaildesigner</td><td><a href="https://www.instagram.com/jhenefernaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/jhenefernaildesigner/</a></td></tr>
+<tr><td>39</td><td>@doryel.nails</td><td><a href="https://www.instagram.com/doryel.nails/" target="_blank" rel="noopener">https://www.instagram.com/doryel.nails/</a></td></tr>
+<tr><td>40</td><td>@biabrognanails</td><td><a href="https://www.instagram.com/biabrognanails/" target="_blank" rel="noopener">https://www.instagram.com/biabrognanails/</a></td></tr>
+<tr><td>41</td><td>@luisfvolia</td><td><a href="https://www.instagram.com/luisfvolia/" target="_blank" rel="noopener">https://www.instagram.com/luisfvolia/</a></td></tr>
+<tr><td>42</td><td>@kelvya.sa</td><td><a href="https://www.instagram.com/kelvya.sa/" target="_blank" rel="noopener">https://www.instagram.com/kelvya.sa/</a></td></tr>
+<tr><td>43</td><td>@daymotanailsoficial</td><td><a href="https://www.instagram.com/daymotanailsoficial/" target="_blank" rel="noopener">https://www.instagram.com/daymotanailsoficial/</a></td></tr>
+<tr><td>44</td><td>@talineleonelnails.pro</td><td><a href="https://www.instagram.com/talineleonelnails.pro/" target="_blank" rel="noopener">https://www.instagram.com/talineleonelnails.pro/</a></td></tr>
+<tr><td>45</td><td>@studios_eslane_silva_</td><td><a href="https://www.instagram.com/studios_eslane_silva_/" target="_blank" rel="noopener">https://www.instagram.com/studios_eslane_silva_/</a></td></tr>
+<tr><td>46</td><td>@studio__bf</td><td><a href="https://www.instagram.com/studio__bf/" target="_blank" rel="noopener">https://www.instagram.com/studio__bf/</a></td></tr>
+<tr><td>47</td><td>@amandaalvesunhas</td><td><a href="https://www.instagram.com/amandaalvesunhas/" target="_blank" rel="noopener">https://www.instagram.com/amandaalvesunhas/</a></td></tr>
+<tr><td>48</td><td>@samarasilva_master</td><td><a href="https://www.instagram.com/samarasilva_master/" target="_blank" rel="noopener">https://www.instagram.com/samarasilva_master/</a></td></tr>
+<tr><td>49</td><td>@maisasantiagonails</td><td><a href="https://www.instagram.com/maisasantiagonails/" target="_blank" rel="noopener">https://www.instagram.com/maisasantiagonails/</a></td></tr>
+<tr><td>50</td><td>@michelly_nailsoficial</td><td><a href="https://www.instagram.com/michelly_nailsoficial/" target="_blank" rel="noopener">https://www.instagram.com/michelly_nailsoficial/</a></td></tr>
+<tr><td>51</td><td>@brendamelo_nailmaster</td><td><a href="https://www.instagram.com/brendamelo_nailmaster/" target="_blank" rel="noopener">https://www.instagram.com/brendamelo_nailmaster/</a></td></tr>
+<tr><td>52</td><td>@lucypnails</td><td><a href="https://www.instagram.com/lucypnails/" target="_blank" rel="noopener">https://www.instagram.com/lucypnails/</a></td></tr>
+</tbody></table>
+</section>
+<section id="tab-marca2" class="tab-panel"><div class="toolbar"><input type="text" placeholder="Filtrar influenciadores..." data-filter="tab-marca2"><span class="info">Mostrando <b data-count="tab-marca2">38</b> de 38 influenciadores em bluwe.br</span></div><table>
+<thead><tr><th>#</th><th>Influenciador</th><th>Link do Perfil</th></tr></thead><tbody>
+<tr><td>1</td><td>@loideboaventuranails</td><td><a href="https://www.instagram.com/loideboaventuranails/" target="_blank" rel="noopener">https://www.instagram.com/loideboaventuranails/</a></td></tr>
+<tr><td>2</td><td>@laramachadopro</td><td><a href="https://www.instagram.com/laramachadopro/" target="_blank" rel="noopener">https://www.instagram.com/laramachadopro/</a></td></tr>
+<tr><td>3</td><td>@kamilavieiranails</td><td><a href="https://www.instagram.com/kamilavieiranails/" target="_blank" rel="noopener">https://www.instagram.com/kamilavieiranails/</a></td></tr>
+<tr><td>4</td><td>@lauranailsacademy</td><td><a href="https://www.instagram.com/lauranailsacademy/" target="_blank" rel="noopener">https://www.instagram.com/lauranailsacademy/</a></td></tr>
+<tr><td>5</td><td>@maykemullernails</td><td><a href="https://www.instagram.com/maykemullernails/" target="_blank" rel="noopener">https://www.instagram.com/maykemullernails/</a></td></tr>
+<tr><td>6</td><td>@naiaramenossinails</td><td><a href="https://www.instagram.com/naiaramenossinails/" target="_blank" rel="noopener">https://www.instagram.com/naiaramenossinails/</a></td></tr>
+<tr><td>7</td><td>@carolinemnails</td><td><a href="https://www.instagram.com/carolinemnails/" target="_blank" rel="noopener">https://www.instagram.com/carolinemnails/</a></td></tr>
+<tr><td>8</td><td>@fernandaakemi__</td><td><a href="https://www.instagram.com/fernandaakemi__/" target="_blank" rel="noopener">https://www.instagram.com/fernandaakemi__/</a></td></tr>
+<tr><td>9</td><td>@ingridpena.nailspa</td><td><a href="https://www.instagram.com/ingridpena.nailspa/" target="_blank" rel="noopener">https://www.instagram.com/ingridpena.nailspa/</a></td></tr>
+<tr><td>10</td><td>@byhelonails</td><td><a href="https://www.instagram.com/byhelonails/" target="_blank" rel="noopener">https://www.instagram.com/byhelonails/</a></td></tr>
+<tr><td>11</td><td>@lorenasouza.nailss</td><td><a href="https://www.instagram.com/lorenasouza.nailss/" target="_blank" rel="noopener">https://www.instagram.com/lorenasouza.nailss/</a></td></tr>
+<tr><td>12</td><td>@julianapaivanaildesigner</td><td><a href="https://www.instagram.com/julianapaivanaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/julianapaivanaildesigner/</a></td></tr>
+<tr><td>13</td><td>@francinecalinski_</td><td><a href="https://www.instagram.com/francinecalinski_/" target="_blank" rel="noopener">https://www.instagram.com/francinecalinski_/</a></td></tr>
+<tr><td>14</td><td>@nailssbyduda</td><td><a href="https://www.instagram.com/nailssbyduda/" target="_blank" rel="noopener">https://www.instagram.com/nailssbyduda/</a></td></tr>
+<tr><td>15</td><td>@lararamos.nails</td><td><a href="https://www.instagram.com/lararamos.nails/" target="_blank" rel="noopener">https://www.instagram.com/lararamos.nails/</a></td></tr>
+<tr><td>16</td><td>@bluwe.ladob</td><td><a href="https://www.instagram.com/bluwe.ladob/" target="_blank" rel="noopener">https://www.instagram.com/bluwe.ladob/</a></td></tr>
+<tr><td>17</td><td>@laraaguiarnails</td><td><a href="https://www.instagram.com/laraaguiarnails/" target="_blank" rel="noopener">https://www.instagram.com/laraaguiarnails/</a></td></tr>
+<tr><td>18</td><td>@annalaura.naildesigner</td><td><a href="https://www.instagram.com/annalaura.naildesigner/" target="_blank" rel="noopener">https://www.instagram.com/annalaura.naildesigner/</a></td></tr>
+<tr><td>19</td><td>@vitoriasalvatore.br</td><td><a href="https://www.instagram.com/vitoriasalvatore.br/" target="_blank" rel="noopener">https://www.instagram.com/vitoriasalvatore.br/</a></td></tr>
+<tr><td>20</td><td>@unhasdagah</td><td><a href="https://www.instagram.com/unhasdagah/" target="_blank" rel="noopener">https://www.instagram.com/unhasdagah/</a></td></tr>
+<tr><td>21</td><td>@kelitaunhas</td><td><a href="https://www.instagram.com/kelitaunhas/" target="_blank" rel="noopener">https://www.instagram.com/kelitaunhas/</a></td></tr>
+<tr><td>22</td><td>@mireiateixeira.nails</td><td><a href="https://www.instagram.com/mireiateixeira.nails/" target="_blank" rel="noopener">https://www.instagram.com/mireiateixeira.nails/</a></td></tr>
+<tr><td>23</td><td>@gabriellacarvalho_nails</td><td><a href="https://www.instagram.com/gabriellacarvalho_nails/" target="_blank" rel="noopener">https://www.instagram.com/gabriellacarvalho_nails/</a></td></tr>
+<tr><td>24</td><td>@schwambachedna</td><td><a href="https://www.instagram.com/schwambachedna/" target="_blank" rel="noopener">https://www.instagram.com/schwambachedna/</a></td></tr>
+<tr><td>25</td><td>@kelenfrese_nails</td><td><a href="https://www.instagram.com/kelenfrese_nails/" target="_blank" rel="noopener">https://www.instagram.com/kelenfrese_nails/</a></td></tr>
+<tr><td>26</td><td>@eugloriafalcao</td><td><a href="https://www.instagram.com/eugloriafalcao/" target="_blank" rel="noopener">https://www.instagram.com/eugloriafalcao/</a></td></tr>
+<tr><td>27</td><td>@dhessivane_lima</td><td><a href="https://www.instagram.com/dhessivane_lima/" target="_blank" rel="noopener">https://www.instagram.com/dhessivane_lima/</a></td></tr>
+<tr><td>28</td><td>@studiobrush_nails</td><td><a href="https://www.instagram.com/studiobrush_nails/" target="_blank" rel="noopener">https://www.instagram.com/studiobrush_nails/</a></td></tr>
+<tr><td>29</td><td>@gabireginanaildesigner</td><td><a href="https://www.instagram.com/gabireginanaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/gabireginanaildesigner/</a></td></tr>
+<tr><td>30</td><td>@alicemallmannn</td><td><a href="https://www.instagram.com/alicemallmannn/" target="_blank" rel="noopener">https://www.instagram.com/alicemallmannn/</a></td></tr>
+<tr><td>31</td><td>@palomavieira.nails</td><td><a href="https://www.instagram.com/palomavieira.nails/" target="_blank" rel="noopener">https://www.instagram.com/palomavieira.nails/</a></td></tr>
+<tr><td>32</td><td>@janesilvanails</td><td><a href="https://www.instagram.com/janesilvanails/" target="_blank" rel="noopener">https://www.instagram.com/janesilvanails/</a></td></tr>
+<tr><td>33</td><td>@tainacardosodesignerdeunhas</td><td><a href="https://www.instagram.com/tainacardosodesignerdeunhas/" target="_blank" rel="noopener">https://www.instagram.com/tainacardosodesignerdeunhas/</a></td></tr>
+<tr><td>34</td><td>@rafaelamarzanonails</td><td><a href="https://www.instagram.com/rafaelamarzanonails/" target="_blank" rel="noopener">https://www.instagram.com/rafaelamarzanonails/</a></td></tr>
+<tr><td>35</td><td>@festhairbrasil</td><td><a href="https://www.instagram.com/festhairbrasil/" target="_blank" rel="noopener">https://www.instagram.com/festhairbrasil/</a></td></tr>
+<tr><td>36</td><td>@allungaredistribuidoranail</td><td><a href="https://www.instagram.com/allungaredistribuidoranail/" target="_blank" rel="noopener">https://www.instagram.com/allungaredistribuidoranail/</a></td></tr>
+<tr><td>37</td><td>@erika.mazziero</td><td><a href="https://www.instagram.com/erika.mazziero/" target="_blank" rel="noopener">https://www.instagram.com/erika.mazziero/</a></td></tr>
+<tr><td>38</td><td>@maosde_fadastudio</td><td><a href="https://www.instagram.com/maosde_fadastudio/" target="_blank" rel="noopener">https://www.instagram.com/maosde_fadastudio/</a></td></tr>
+</tbody></table>
+</section>
+<section id="tab-marca3" class="tab-panel"><div class="toolbar"><input type="text" placeholder="Filtrar influenciadores..." data-filter="tab-marca3"><span class="info">Mostrando <b data-count="tab-marca3">35</b> de 35 influenciadores em anylovy.cosmeticos</span></div><table>
+<thead><tr><th>#</th><th>Influenciador</th><th>Link do Perfil</th></tr></thead><tbody>
+<tr><td>1</td><td>@allungaredistribuidoranail</td><td><a href="https://www.instagram.com/allungaredistribuidoranail/" target="_blank" rel="noopener">https://www.instagram.com/allungaredistribuidoranail/</a></td></tr>
+<tr><td>2</td><td>@mayracostanails_</td><td><a href="https://www.instagram.com/mayracostanails_/" target="_blank" rel="noopener">https://www.instagram.com/mayracostanails_/</a></td></tr>
+<tr><td>3</td><td>@laizatatiane_nails</td><td><a href="https://www.instagram.com/laizatatiane_nails/" target="_blank" rel="noopener">https://www.instagram.com/laizatatiane_nails/</a></td></tr>
+<tr><td>4</td><td>@sublimeunhas</td><td><a href="https://www.instagram.com/sublimeunhas/" target="_blank" rel="noopener">https://www.instagram.com/sublimeunhas/</a></td></tr>
+<tr><td>5</td><td>@livianarahdesigner</td><td><a href="https://www.instagram.com/livianarahdesigner/" target="_blank" rel="noopener">https://www.instagram.com/livianarahdesigner/</a></td></tr>
+<tr><td>6</td><td>@giselledamattanails</td><td><a href="https://www.instagram.com/giselledamattanails/" target="_blank" rel="noopener">https://www.instagram.com/giselledamattanails/</a></td></tr>
+<tr><td>7</td><td>@jullyarodriguesnails</td><td><a href="https://www.instagram.com/jullyarodriguesnails/" target="_blank" rel="noopener">https://www.instagram.com/jullyarodriguesnails/</a></td></tr>
+<tr><td>8</td><td>@myla_oliveira.nails</td><td><a href="https://www.instagram.com/myla_oliveira.nails/" target="_blank" rel="noopener">https://www.instagram.com/myla_oliveira.nails/</a></td></tr>
+<tr><td>9</td><td>@lary_kristhynne</td><td><a href="https://www.instagram.com/lary_kristhynne/" target="_blank" rel="noopener">https://www.instagram.com/lary_kristhynne/</a></td></tr>
+<tr><td>10</td><td>@gabrielafacure</td><td><a href="https://www.instagram.com/gabrielafacure/" target="_blank" rel="noopener">https://www.instagram.com/gabrielafacure/</a></td></tr>
+<tr><td>11</td><td>@gabiiunhas_</td><td><a href="https://www.instagram.com/gabiiunhas_/" target="_blank" rel="noopener">https://www.instagram.com/gabiiunhas_/</a></td></tr>
+<tr><td>12</td><td>@wellenpereiranail</td><td><a href="https://www.instagram.com/wellenpereiranail/" target="_blank" rel="noopener">https://www.instagram.com/wellenpereiranail/</a></td></tr>
+<tr><td>13</td><td>@katimaraloponails</td><td><a href="https://www.instagram.com/katimaraloponails/" target="_blank" rel="noopener">https://www.instagram.com/katimaraloponails/</a></td></tr>
+<tr><td>14</td><td>@karla_fernandesnaildesigner</td><td><a href="https://www.instagram.com/karla_fernandesnaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/karla_fernandesnaildesigner/</a></td></tr>
+<tr><td>15</td><td>@laryssabrito_nails</td><td><a href="https://www.instagram.com/laryssabrito_nails/" target="_blank" rel="noopener">https://www.instagram.com/laryssabrito_nails/</a></td></tr>
+<tr><td>16</td><td>@netilinmnails</td><td><a href="https://www.instagram.com/netilinmnails/" target="_blank" rel="noopener">https://www.instagram.com/netilinmnails/</a></td></tr>
+<tr><td>17</td><td>@lorranylimanails</td><td><a href="https://www.instagram.com/lorranylimanails/" target="_blank" rel="noopener">https://www.instagram.com/lorranylimanails/</a></td></tr>
+<tr><td>18</td><td>@jessicafranca.unhas</td><td><a href="https://www.instagram.com/jessicafranca.unhas/" target="_blank" rel="noopener">https://www.instagram.com/jessicafranca.unhas/</a></td></tr>
+<tr><td>19</td><td>@iasminsantos_nails_</td><td><a href="https://www.instagram.com/iasminsantos_nails_/" target="_blank" rel="noopener">https://www.instagram.com/iasminsantos_nails_/</a></td></tr>
+<tr><td>20</td><td>@rafaellanails_design</td><td><a href="https://www.instagram.com/rafaellanails_design/" target="_blank" rel="noopener">https://www.instagram.com/rafaellanails_design/</a></td></tr>
+<tr><td>21</td><td>@thayna_santos_nails</td><td><a href="https://www.instagram.com/thayna_santos_nails/" target="_blank" rel="noopener">https://www.instagram.com/thayna_santos_nails/</a></td></tr>
+<tr><td>22</td><td>@manuuu.ferrer</td><td><a href="https://www.instagram.com/manuuu.ferrer/" target="_blank" rel="noopener">https://www.instagram.com/manuuu.ferrer/</a></td></tr>
+<tr><td>23</td><td>@ju_favorita</td><td><a href="https://www.instagram.com/ju_favorita/" target="_blank" rel="noopener">https://www.instagram.com/ju_favorita/</a></td></tr>
+<tr><td>24</td><td>@hairnor.pe</td><td><a href="https://www.instagram.com/hairnor.pe/" target="_blank" rel="noopener">https://www.instagram.com/hairnor.pe/</a></td></tr>
+<tr><td>25</td><td>@jennifercarvalhostudio</td><td><a href="https://www.instagram.com/jennifercarvalhostudio/" target="_blank" rel="noopener">https://www.instagram.com/jennifercarvalhostudio/</a></td></tr>
+<tr><td>26</td><td>@nailcaoliveira_</td><td><a href="https://www.instagram.com/nailcaoliveira_/" target="_blank" rel="noopener">https://www.instagram.com/nailcaoliveira_/</a></td></tr>
+<tr><td>27</td><td>@nannyaraujo.nails</td><td><a href="https://www.instagram.com/nannyaraujo.nails/" target="_blank" rel="noopener">https://www.instagram.com/nannyaraujo.nails/</a></td></tr>
+<tr><td>28</td><td>@alineloureironails</td><td><a href="https://www.instagram.com/alineloureironails/" target="_blank" rel="noopener">https://www.instagram.com/alineloureironails/</a></td></tr>
+<tr><td>29</td><td>@nirlainemoraes</td><td><a href="https://www.instagram.com/nirlainemoraes/" target="_blank" rel="noopener">https://www.instagram.com/nirlainemoraes/</a></td></tr>
+<tr><td>30</td><td>@rayssaelizana_nailsacademy</td><td><a href="https://www.instagram.com/rayssaelizana_nailsacademy/" target="_blank" rel="noopener">https://www.instagram.com/rayssaelizana_nailsacademy/</a></td></tr>
+<tr><td>31</td><td>@jessycafernandesnails</td><td><a href="https://www.instagram.com/jessycafernandesnails/" target="_blank" rel="noopener">https://www.instagram.com/jessycafernandesnails/</a></td></tr>
+<tr><td>32</td><td>@tatianamagalhaesnails</td><td><a href="https://www.instagram.com/tatianamagalhaesnails/" target="_blank" rel="noopener">https://www.instagram.com/tatianamagalhaesnails/</a></td></tr>
+<tr><td>33</td><td>@cledivanialobo_nails</td><td><a href="https://www.instagram.com/cledivanialobo_nails/" target="_blank" rel="noopener">https://www.instagram.com/cledivanialobo_nails/</a></td></tr>
+<tr><td>34</td><td>@ranny.nailss</td><td><a href="https://www.instagram.com/ranny.nailss/" target="_blank" rel="noopener">https://www.instagram.com/ranny.nailss/</a></td></tr>
+<tr><td>35</td><td>@vivyunhas_</td><td><a href="https://www.instagram.com/vivyunhas_/" target="_blank" rel="noopener">https://www.instagram.com/vivyunhas_/</a></td></tr>
+</tbody></table>
+</section>
+<section id="tab-marca4" class="tab-panel"><div class="toolbar"><input type="text" placeholder="Filtrar influenciadores..." data-filter="tab-marca4"><span class="info">Mostrando <b data-count="tab-marca4">26</b> de 26 influenciadores em uzenails</span></div><table>
+<thead><tr><th>#</th><th>Influenciador</th><th>Link do Perfil</th></tr></thead><tbody>
+<tr><td>1</td><td>@allungaredistribuidoranail</td><td><a href="https://www.instagram.com/allungaredistribuidoranail/" target="_blank" rel="noopener">https://www.instagram.com/allungaredistribuidoranail/</a></td></tr>
+<tr><td>2</td><td>@katibrito</td><td><a href="https://www.instagram.com/katibrito/" target="_blank" rel="noopener">https://www.instagram.com/katibrito/</a></td></tr>
+<tr><td>3</td><td>@jaysonsilvaoficial</td><td><a href="https://www.instagram.com/jaysonsilvaoficial/" target="_blank" rel="noopener">https://www.instagram.com/jaysonsilvaoficial/</a></td></tr>
+<tr><td>4</td><td>@veronicamottanails</td><td><a href="https://www.instagram.com/veronicamottanails/" target="_blank" rel="noopener">https://www.instagram.com/veronicamottanails/</a></td></tr>
+<tr><td>5</td><td>@cibelecosta_nails</td><td><a href="https://www.instagram.com/cibelecosta_nails/" target="_blank" rel="noopener">https://www.instagram.com/cibelecosta_nails/</a></td></tr>
+<tr><td>6</td><td>@railoncastro_unhas</td><td><a href="https://www.instagram.com/railoncastro_unhas/" target="_blank" rel="noopener">https://www.instagram.com/railoncastro_unhas/</a></td></tr>
+<tr><td>7</td><td>@palomapolli_nails</td><td><a href="https://www.instagram.com/palomapolli_nails/" target="_blank" rel="noopener">https://www.instagram.com/palomapolli_nails/</a></td></tr>
+<tr><td>8</td><td>@esthergomes_unhas</td><td><a href="https://www.instagram.com/esthergomes_unhas/" target="_blank" rel="noopener">https://www.instagram.com/esthergomes_unhas/</a></td></tr>
+<tr><td>9</td><td>@nanynailscuiaba</td><td><a href="https://www.instagram.com/nanynailscuiaba/" target="_blank" rel="noopener">https://www.instagram.com/nanynailscuiaba/</a></td></tr>
+<tr><td>10</td><td>@divas_nailsart</td><td><a href="https://www.instagram.com/divas_nailsart/" target="_blank" rel="noopener">https://www.instagram.com/divas_nailsart/</a></td></tr>
+<tr><td>11</td><td>@joyceyasminnails</td><td><a href="https://www.instagram.com/joyceyasminnails/" target="_blank" rel="noopener">https://www.instagram.com/joyceyasminnails/</a></td></tr>
+<tr><td>12</td><td>@raillastefany.nail</td><td><a href="https://www.instagram.com/raillastefany.nail/" target="_blank" rel="noopener">https://www.instagram.com/raillastefany.nail/</a></td></tr>
+<tr><td>13</td><td>@cleo.maria.nails</td><td><a href="https://www.instagram.com/cleo.maria.nails/" target="_blank" rel="noopener">https://www.instagram.com/cleo.maria.nails/</a></td></tr>
+<tr><td>14</td><td>@studiobygiullia</td><td><a href="https://www.instagram.com/studiobygiullia/" target="_blank" rel="noopener">https://www.instagram.com/studiobygiullia/</a></td></tr>
+<tr><td>15</td><td>@emilynailpro</td><td><a href="https://www.instagram.com/emilynailpro/" target="_blank" rel="noopener">https://www.instagram.com/emilynailpro/</a></td></tr>
+<tr><td>16</td><td>@akarolynamaster</td><td><a href="https://www.instagram.com/akarolynamaster/" target="_blank" rel="noopener">https://www.instagram.com/akarolynamaster/</a></td></tr>
+<tr><td>17</td><td>@francielycarvalhonails</td><td><a href="https://www.instagram.com/francielycarvalhonails/" target="_blank" rel="noopener">https://www.instagram.com/francielycarvalhonails/</a></td></tr>
+<tr><td>18</td><td>@biagomesnail</td><td><a href="https://www.instagram.com/biagomesnail/" target="_blank" rel="noopener">https://www.instagram.com/biagomesnail/</a></td></tr>
+<tr><td>19</td><td>@paulasouzaanails</td><td><a href="https://www.instagram.com/paulasouzaanails/" target="_blank" rel="noopener">https://www.instagram.com/paulasouzaanails/</a></td></tr>
+<tr><td>20</td><td>@jhenifercristinass</td><td><a href="https://www.instagram.com/jhenifercristinass/" target="_blank" rel="noopener">https://www.instagram.com/jhenifercristinass/</a></td></tr>
+<tr><td>21</td><td>@carlaleitenaildesigner</td><td><a href="https://www.instagram.com/carlaleitenaildesigner/" target="_blank" rel="noopener">https://www.instagram.com/carlaleitenaildesigner/</a></td></tr>
+<tr><td>22</td><td>@unhasdovinicius</td><td><a href="https://www.instagram.com/unhasdovinicius/" target="_blank" rel="noopener">https://www.instagram.com/unhasdovinicius/</a></td></tr>
+<tr><td>23</td><td>@rafa.soleil_nails</td><td><a href="https://www.instagram.com/rafa.soleil_nails/" target="_blank" rel="noopener">https://www.instagram.com/rafa.soleil_nails/</a></td></tr>
+<tr><td>24</td><td>@brunachagasnailmaster</td><td><a href="https://www.instagram.com/brunachagasnailmaster/" target="_blank" rel="noopener">https://www.instagram.com/brunachagasnailmaster/</a></td></tr>
+<tr><td>25</td><td>@camillireiis_nails</td><td><a href="https://www.instagram.com/camillireiis_nails/" target="_blank" rel="noopener">https://www.instagram.com/camillireiis_nails/</a></td></tr>
+<tr><td>26</td><td>@beatrizamelianails</td><td><a href="https://www.instagram.com/beatrizamelianails/" target="_blank" rel="noopener">https://www.instagram.com/beatrizamelianails/</a></td></tr>
+</tbody></table>
+</section>
+<section id="tab-marca5" class="tab-panel"><div class="toolbar"><input type="text" placeholder="Filtrar influenciadores..." data-filter="tab-marca5"><span class="info">Mostrando <b data-count="tab-marca5">22</b> de 22 influenciadores em hummaportodas</span></div><table>
+<thead><tr><th>#</th><th>Influenciador</th><th>Link do Perfil</th></tr></thead><tbody>
+<tr><td>1</td><td>@nay__nails</td><td><a href="https://www.instagram.com/nay__nails/" target="_blank" rel="noopener">https://www.instagram.com/nay__nails/</a></td></tr>
+<tr><td>2</td><td>@designerbach</td><td><a href="https://www.instagram.com/designerbach/" target="_blank" rel="noopener">https://www.instagram.com/designerbach/</a></td></tr>
+<tr><td>3</td><td>@bea.bellas_unhas</td><td><a href="https://www.instagram.com/bea.bellas_unhas/" target="_blank" rel="noopener">https://www.instagram.com/bea.bellas_unhas/</a></td></tr>
+<tr><td>4</td><td>@emanuel_humma_</td><td><a href="https://www.instagram.com/emanuel_humma_/" target="_blank" rel="noopener">https://www.instagram.com/emanuel_humma_/</a></td></tr>
+<tr><td>5</td><td>@ritacassia.nailss</td><td><a href="https://www.instagram.com/ritacassia.nailss/" target="_blank" rel="noopener">https://www.instagram.com/ritacassia.nailss/</a></td></tr>
+<tr><td>6</td><td>@perfumariauehara</td><td><a href="https://www.instagram.com/perfumariauehara/" target="_blank" rel="noopener">https://www.instagram.com/perfumariauehara/</a></td></tr>
+<tr><td>7</td><td>@unhas.asbelas</td><td><a href="https://www.instagram.com/unhas.asbelas/" target="_blank" rel="noopener">https://www.instagram.com/unhas.asbelas/</a></td></tr>
+<tr><td>8</td><td>@hummacarol</td><td><a href="https://www.instagram.com/hummacarol/" target="_blank" rel="noopener">https://www.instagram.com/hummacarol/</a></td></tr>
+<tr><td>9</td><td>@rosianialmeidaunhas</td><td><a href="https://www.instagram.com/rosianialmeidaunhas/" target="_blank" rel="noopener">https://www.instagram.com/rosianialmeidaunhas/</a></td></tr>
+<tr><td>10</td><td>@raquelquirinonails</td><td><a href="https://www.instagram.com/raquelquirinonails/" target="_blank" rel="noopener">https://www.instagram.com/raquelquirinonails/</a></td></tr>
+<tr><td>11</td><td>@alidaoliveiranails</td><td><a href="https://www.instagram.com/alidaoliveiranails/" target="_blank" rel="noopener">https://www.instagram.com/alidaoliveiranails/</a></td></tr>
+<tr><td>12</td><td>@edivania.c_nails</td><td><a href="https://www.instagram.com/edivania.c_nails/" target="_blank" rel="noopener">https://www.instagram.com/edivania.c_nails/</a></td></tr>
+<tr><td>13</td><td>@cantinhodavih_nails</td><td><a href="https://www.instagram.com/cantinhodavih_nails/" target="_blank" rel="noopener">https://www.instagram.com/cantinhodavih_nails/</a></td></tr>
+<tr><td>14</td><td>@raiianyrodriigues</td><td><a href="https://www.instagram.com/raiianyrodriigues/" target="_blank" rel="noopener">https://www.instagram.com/raiianyrodriigues/</a></td></tr>
+<tr><td>15</td><td>@evainecosta.nails</td><td><a href="https://www.instagram.com/evainecosta.nails/" target="_blank" rel="noopener">https://www.instagram.com/evainecosta.nails/</a></td></tr>
+<tr><td>16</td><td>@wpnathalia</td><td><a href="https://www.instagram.com/wpnathalia/" target="_blank" rel="noopener">https://www.instagram.com/wpnathalia/</a></td></tr>
+<tr><td>17</td><td>@hummaforlash</td><td><a href="https://www.instagram.com/hummaforlash/" target="_blank" rel="noopener">https://www.instagram.com/hummaforlash/</a></td></tr>
+<tr><td>18</td><td>@andressagadottinails</td><td><a href="https://www.instagram.com/andressagadottinails/" target="_blank" rel="noopener">https://www.instagram.com/andressagadottinails/</a></td></tr>
+<tr><td>19</td><td>@erica.oliverinstrutoramaster</td><td><a href="https://www.instagram.com/erica.oliverinstrutoramaster/" target="_blank" rel="noopener">https://www.instagram.com/erica.oliverinstrutoramaster/</a></td></tr>
+<tr><td>20</td><td>@nailsbynunes</td><td><a href="https://www.instagram.com/nailsbynunes/" target="_blank" rel="noopener">https://www.instagram.com/nailsbynunes/</a></td></tr>
+<tr><td>21</td><td>@moniquecerqueiraoficial</td><td><a href="https://www.instagram.com/moniquecerqueiraoficial/" target="_blank" rel="noopener">https://www.instagram.com/moniquecerqueiraoficial/</a></td></tr>
+<tr><td>22</td><td>@claramareto.nail</td><td><a href="https://www.instagram.com/claramareto.nail/" target="_blank" rel="noopener">https://www.instagram.com/claramareto.nail/</a></td></tr>
+</tbody></table>
+</section>
+
+</div>
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  document.querySelectorAll('input[data-filter]').forEach(input => {
+    input.addEventListener('input', () => {
+      const target = input.dataset.filter;
+      const q = input.value.toLowerCase().trim();
+      const rows = document.querySelectorAll('#' + target + ' tbody tr');
+      let visible = 0;
+      rows.forEach(tr => {
+        const text = tr.innerText.toLowerCase();
+        const show = !q || text.includes(q);
+        tr.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      const counter = document.querySelector('b[data-count="' + target + '"]');
+      if (counter) counter.textContent = visible;
+    });
+  });
+
+  document.querySelectorAll('table').forEach(tbl => {
+    const ths = tbl.querySelectorAll('thead th');
+    ths.forEach((th, idx) => {
+      let asc = true;
+      th.title = 'Clique para ordenar';
+      th.addEventListener('click', () => {
+        const tbody = tbl.querySelector('tbody');
+        const rows = Array.from(tbody.querySelectorAll('tr'));
+        rows.sort((a, b) => {
+          const x = a.children[idx]?.innerText.trim() ?? '';
+          const y = b.children[idx]?.innerText.trim() ?? '';
+          const nx = parseFloat(x.replace(/\./g, '').replace(',', '.'));
+          const ny = parseFloat(y.replace(/\./g, '').replace(',', '.'));
+          if (!isNaN(nx) && !isNaN(ny)) return asc ? nx - ny : ny - nx;
+          return asc ? x.localeCompare(y, 'pt-BR') : y.localeCompare(x, 'pt-BR');
+        });
+        asc = !asc;
+        rows.forEach(r => tbody.appendChild(r));
+      });
+    });
+  });
+</script>
+</body>
+</html>
